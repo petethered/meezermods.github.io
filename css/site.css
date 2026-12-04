@@ -78,3 +78,19 @@ p.center.footer {
 .instagram img {
     height: 50px;
 }
+
+.legal h5 {
+    text-align: left;
+    margin-top: 30px;
+}
+.legal p.updated {
+    opacity: 0.6;
+    font-size: 0.9em;
+}
+.legal a,
+.footer a {
+    color: #fff;
+}
+strong.inline {
+    font-size: 1em;
+}
